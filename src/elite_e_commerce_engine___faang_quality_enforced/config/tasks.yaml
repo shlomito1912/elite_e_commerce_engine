@@ -1,0 +1,269 @@
+---
+force_research_tool_usage_validation:
+  description: "\U0001F50D **MANDATORY RESEARCH VALIDATION - PROVE TOOL USAGE** \U0001F50D\n\n**CRITICAL
+    REQUIREMENT**: You MUST demonstrate actual usage of research tools by providing:\n\n\U0001F4CA
+    **RESEARCH EVIDENCE REQUIRED**:\n1. **SerplyWebSearchTool Results**: Latest React
+    18 patterns with specific examples\n2. **Elite Tech Radar Analysis**: Current
+    best practices for FastAPI + React integration  \n3. **Advanced Research Aggregator**:
+    Stripe payment flow implementation patterns\n4. **Production Code Optimizer**:
+    Performance optimization recommendations\n\n**MANDATORY RESEARCH DOCUMENTATION**:\n-
+    Quote specific articles/sources found via web search\n- List exact library versions
+    and configuration examples\n- Provide performance benchmarks and security recommendations\n-
+    Include real-world implementation patterns from major companies\n\n**VALIDATION
+    PROTOCOL**:\n- Document each tool usage with specific findings\n- Include URLs,
+    article titles, and key insights\n- Provide implementation guidance based on research
+    results\n- Show evidence of tool-generated recommendations\n\n**FAILURE TO RESEARCH**:
+    If no tool usage evidence is provided, immediately stop all code generation and
+    demand research completion with specific tool outputs.\n\nThis task runs BEFORE
+    any code generation and validates that research tools are actually being used
+    effectively."
+  expected_output: 'Complete research report with documented tool usage: 1) Web search
+    results with URLs and insights 2) Tech radar analysis with specific recommendations
+    3) Research aggregator findings with implementation patterns 4) Code optimizer
+    suggestions with performance metrics. Include proof of each tool''s output and
+    how it influences the implementation strategy.'
+  agent: omniscient_system_prophet_architectural_deity_of_the_future
+conduct_mandatory_elite_tech_research:
+  description: "MANDATORY RESEARCH PHASE: Use Advanced Research Aggregator and Elite
+    Tech Radar to research cutting-edge patterns for {project_type}. You MUST research
+    and document:\n\n\U0001F52C REACT ADVANCED PATTERNS: React 18 concurrent features,
+    Suspense boundaries, Error boundaries, Custom hooks with advanced patterns, React.memo
+    optimization, useCallback/useMemo patterns, Context optimization, Zustand/Redux
+    Toolkit Query\n\n\U0001F680 BACKEND ELITE PATTERNS: FastAPI dependency injection,
+    async/await best practices, SQLAlchemy 2.0 with relationships, Pydantic V2 validation,
+    WebSocket implementation, Background tasks with Celery, Redis caching strategies,
+    JWT + OAuth2 implementation\n\n\U0001F4B3 ECOMMERCE REQUIREMENTS: Stripe payment
+    integration, Shopping cart persistence, User authentication flows, Product search
+    with Elasticsearch, Real-time order tracking, Admin dashboard patterns, Inventory
+    management, Email notifications\n\n⚡ PERFORMANCE OPTIMIZATION: Code splitting
+    strategies, Bundle optimization, Service Worker implementation, Image optimization,
+    API caching, Database query optimization, CDN configuration\n\n\U0001F6E1️ SECURITY
+    PATTERNS: Input validation, SQL injection prevention, XSS protection, CSRF tokens,
+    Rate limiting, Encryption best practices\n\nThis research is MANDATORY before
+    any code generation begins."
+  expected_output: Comprehensive research report with specific implementation patterns,
+    code examples, and architectural decisions for elite-level {project_type}. Include
+    exact library versions, configuration examples, and implementation strategies
+    that will be used in subsequent tasks.
+  agent: omniscient_system_prophet_architectural_deity_of_the_future
+  context:
+  - force_research_tool_usage_validation
+generate_revolutionary_faang_level_architecture:
+  description: "\U0001F3AF **GENERATE COMPLETE FULL-STACK E-COMMERCE APPLICATION -
+    NO SHORTCUTS ALLOWED** \U0001F3AF\n\n**\U0001F6A8 ABSOLUTE ZERO TOLERANCE POLICY:**\n-
+    ❌ **NO `pass` statements anywhere** - Every function MUST be fully implemented\n-
+    ❌ **NO placeholder comments** - Every line must be functional code\n- ❌ **NO basic
+    implementations** - Everything must use advanced patterns\n- ❌ **NO empty functions**
+    - All endpoints, components, and logic must work\n\n**⚛️ REACT FRONTEND - MANDATORY
+    COMPLETE IMPLEMENTATION:**\n```javascript\n// REQUIRED: React 18 with ALL these
+    patterns implemented:\nimport React, { Suspense, useCallback, useMemo, ErrorBoundary
+    } from 'react';\nimport { Provider } from 'react-redux';\nimport { configureStore
+    } from '@reduxjs/toolkit';\nimport { createAsyncThunk, createSlice } from '@reduxjs/toolkit';\n\n//
+    MANDATORY COMPLETE COMPONENTS (not basic - advanced patterns):\n✅ LoginForm.js
+    - Complete JWT handling with error boundaries\n✅ ProductCatalog.js - Advanced
+    search/filtering with useMemo optimization\n✅ ShoppingCart.js - Real-time updates
+    with WebSocket integration\n✅ CheckoutForm.js - Complete Stripe integration with
+    error handling\n✅ UserProfile.js - Full order history with pagination\n✅ AdminDashboard.js
+    - Complete product management with async operations\n✅ ErrorBoundary.js - Complete
+    error catching and fallback UI\n✅ LoadingSpinner.js - Suspense-compatible loading
+    components\n```\n\n**\U0001F40D FASTAPI BACKEND - MANDATORY COMPLETE IMPLEMENTATION:**\n```python\n#
+    REQUIRED: Complete FastAPI with ALL these fully implemented:\nfrom fastapi import
+    FastAPI, Depends, WebSocket, HTTPException, status\nfrom fastapi.security import
+    OAuth2PasswordBearer, OAuth2PasswordRequestForm\nimport stripe\nimport jwt\nimport
+    bcrypt\nfrom sqlalchemy.orm import Session\nimport asyncio\n\n# MANDATORY COMPLETE
+    ENDPOINTS (fully functional, no pass statements):\n@app.post(\"/auth/login\")
+    \ # Complete JWT token generation + validation\n@app.post(\"/auth/register\")
+    \ # Complete user creation with password hashing\n@app.get(\"/products\")  # Complete
+    product listing with search/filtering\n@app.post(\"/cart/add\")  # Complete cart
+    management with persistence\n@app.post(\"/payments/intent\")  # Complete Stripe
+    payment processing\n@app.websocket(\"/ws/{user_id}\")  # Complete real-time notifications\n@app.get(\"/orders/{user_id}\")
+    \ # Complete order history management\n@app.put(\"/products/{product_id}\")  #
+    Complete product management for admin\n```\n\n**\U0001F510 AUTHENTICATION SYSTEM
+    - COMPLETE IMPLEMENTATION REQUIRED:**\n- ✅ Complete JWT token generation with
+    proper secret key\n- ✅ Complete password hashing with bcrypt\n- ✅ Complete middleware
+    for protected routes\n- ✅ Complete refresh token handling\n- ✅ Complete user session
+    management\n\n**\U0001F4B3 STRIPE INTEGRATION - COMPLETE IMPLEMENTATION REQUIRED:**\n-
+    ✅ Complete payment intent creation with error handling\n- ✅ Complete webhook handling
+    for payment confirmation\n- ✅ Complete order processing after successful payment\n-
+    ✅ Complete payment method management\n- ✅ Complete refund processing capabilities\n\n**⚡
+    WEBSOCKET IMPLEMENTATION - COMPLETE IMPLEMENTATION REQUIRED:**\n- ✅ Complete real-time
+    shopping cart synchronization\n- ✅ Complete order status notifications\n- ✅ Complete
+    inventory updates broadcast\n- ✅ Complete admin notification system\n\n**\U0001F6D2
+    E-COMMERCE BUSINESS LOGIC - COMPLETE IMPLEMENTATION REQUIRED:**\n- ✅ Complete
+    product catalog with advanced search (Elasticsearch-like)\n- ✅ Complete shopping
+    cart with persistence and synchronization\n- ✅ Complete user profiles with order
+    history and preferences  \n- ✅ Complete inventory management with stock tracking\n-
+    ✅ Complete order processing workflow with status updates\n- ✅ Complete admin dashboard
+    with analytics and management\n\n**\U0001F4C1 PROJECT STRUCTURE - COMPLETE FILES
+    REQUIRED:**\n```\n/frontend (React 18)\n├── src/components/ (10+ complete components)\n├──
+    src/store/ (Redux Toolkit with complete slices)\n├── src/hooks/ (Custom hooks
+    for cart, auth, products)\n├── src/services/ (Complete API integration layer)\n├──
+    package.json (complete dependencies)\n└── webpack.config.js (production-ready)\n\n/backend
+    (FastAPI) \n├── main.py (complete FastAPI app with all routes)\n├── models.py
+    (complete SQLAlchemy models with relationships)\n├── schemas.py (complete Pydantic
+    schemas for validation)\n├── database.py (complete DB connection and session management)\n├──
+    auth.py (complete JWT authentication system)\n├── requirements.txt (all necessary
+    dependencies)\n```\n\n**\U0001F525 IMPLEMENTATION QUALITY STANDARDS:**\n- Every
+    React component must use advanced patterns (memo, callbacks, context optimization)\n-
+    Every FastAPI endpoint must have complete business logic, not just structure\n-
+    Every database model must have proper relationships and constraints\n- Every API
+    call must have proper error handling and validation\n- Every form must have comprehensive
+    validation and user feedback\n- Every authentication flow must be production-ready
+    with security best practices\n\n**⚠️ CRITICAL REQUIREMENT:** \nOutput the COMPLETE
+    CODEBASE with every file's full content. No summaries, no \"similar to above\",
+    no placeholders. Every single file must contain the complete, working, production-ready
+    code."
+  expected_output: 'Complete FAANG-quality codebase delivered as STRUCTURED OUTPUT
+    including: 1) Full React frontend with all component files and their complete
+    code 2) Complete FastAPI backend with all Python files and their full implementations
+    3) All configuration files (package.json, requirements.txt, Docker files) 4) Database
+    models, authentication logic, and API endpoints 5) All code must be provided in
+    full - no placeholders, no partial implementations 6) Structure the output clearly
+    with file paths and complete file contents so validation can occur'
+  agent: quantum_level_full_stack_master_ai_innovation_overlord
+  context:
+  - force_research_tool_usage_validation
+  - conduct_mandatory_elite_tech_research
+conduct_elite_architectural_analysis:
+  description: "Perform revolutionary architectural analysis using cutting-edge research
+    tools to identify the most innovative patterns for {project_type}. Research architectural
+    decisions from Google's Kubernetes team, Netflix's chaos engineering principles,
+    Meta's React concurrent rendering, Amazon's event-driven architectures, and Tesla's
+    real-time processing systems.\n\n\U0001F3AF ANALYSIS FOCUS: Microservices vs.
+    modular monolith trade-offs, event-driven architecture patterns, CQRS implementation,
+    distributed caching strategies, real-time data synchronization, security-first
+    design principles, performance optimization patterns, scalability bottlenecks
+    identification.\n\n\U0001F52C RESEARCH AREAS: Study emerging patterns like micro-frontends,
+    serverless-first architectures, edge computing integration, AI-driven system design,
+    quantum-resistant security patterns, and carbon-efficient computing.\n\nUse Production
+    Code Optimizer to validate all architectural decisions and provide next-generation
+    recommendations that anticipate future technology trends."
+  expected_output: 'Comprehensive architectural analysis report with: 1) Revolutionary
+    architecture recommendations 2) Performance and scalability projections 3) Security
+    vulnerability assessment 4) Future-proofing strategies 5) Technology stack optimization
+    6) Implementation roadmap with priorities 7) Risk assessment and mitigation strategies'
+  agent: omniscient_system_prophet_architectural_deity_of_the_future
+  context:
+  - generate_revolutionary_faang_level_architecture
+create_world_class_documentation_masterpiece:
+  description: "Create revolutionary documentation for {project_type} that rivals
+    Apple's Human Interface Guidelines, Google's Material Design documentation, and
+    Stripe's API reference. Research cutting-edge documentation strategies from industry
+    leaders.\n\n\U0001F4DA DOCUMENTATION SUITE: Interactive README with animated GIFs
+    and live demos, comprehensive API documentation with Swagger/OpenAPI 3.0, step-by-step
+    tutorials with code playgrounds, architecture decision records (ADRs), performance
+    optimization guides, security implementation guides, troubleshooting documentation
+    with common scenarios.\n\n\U0001F3A8 ADVANCED FEATURES: Interactive code examples,
+    auto-generated API docs, multi-language support, search functionality, responsive
+    design, accessibility compliance, dark/light theme support, mobile-optimized viewing.\n\n\U0001F4A1
+    INNOVATION: AI-powered documentation assistant, progressive disclosure patterns,
+    contextual help systems, video integration planning, community contribution guidelines,
+    advanced search and filtering.\n\nResearch documentation innovations from successful
+    open-source projects and create documentation that becomes the new industry standard."
+  expected_output: 'Complete world-class documentation package: 1) Interactive README
+    with demos 2) Comprehensive API documentation 3) Developer tutorials and guides
+    4) Architecture documentation with diagrams 5) Performance and security guides
+    6) Troubleshooting and FAQ 7) Contribution guidelines and community docs'
+  agent: transcendent_documentation_architect_universal_knowledge_synthesizer
+  context:
+  - generate_revolutionary_faang_level_architecture
+  - conduct_elite_architectural_analysis
+engineer_nasa_grade_test_infrastructure:
+  description: "Engineer MANDATORY comprehensive testing infrastructure for {project_type}
+    with SPECIFIC REQUIREMENTS:\n\n\U0001F9EA REQUIRED TESTING LAYERS:\n- Jest + React
+    Testing Library for React components with 95%+ coverage\n- Cypress or Playwright
+    for E2E testing with visual regression\n- Supertest for API endpoint testing with
+    authentication flows\n- Property-based testing with fast-check for business logic\n-
+    Performance testing with Lighthouse CI and k6\n- Security testing with OWASP ZAP
+    integration\n- Accessibility testing with axe-core\n- Load testing for payment
+    processing and checkout flows\n\n\U0001F916 AI-POWERED TESTING FEATURES:\n- Automated
+    test case generation for form validation scenarios\n- Smart test selection based
+    on code changes\n- Mutation testing to validate test quality\n- Chaos engineering
+    for resilience testing\n- A/B testing infrastructure for UI components\n- Performance
+    regression detection\n\n\U0001F3AF SPECIFIC TEST REQUIREMENTS:\n- Authentication
+    flow testing (login, logout, token refresh)\n- Payment integration testing (Stripe
+    webhook mocking)\n- Real-time WebSocket connection testing\n- Shopping cart persistence
+    testing\n- Form validation testing with edge cases\n- Error boundary testing with
+    simulated failures\n- Mobile responsive testing across devices\n- Cross-browser
+    compatibility testing\n\n\U0001F527 TESTING INFRASTRUCTURE:\n- GitHub Actions
+    CI/CD with automated test running\n- Test coverage reporting with detailed metrics\n-
+    Test result visualization and reporting\n- Parallel test execution for faster
+    feedback\n- Database seeding for integration tests\n- Mock service worker for
+    API testing\n- Docker containers for isolated test environments\n\nNO BASIC TESTING
+    ALLOWED. Every test must demonstrate advanced patterns and comprehensive coverage."
+  expected_output: 'Complete elite testing infrastructure: 1) Comprehensive unit test
+    suites with high coverage 2) Advanced integration and E2E testing 3) Performance
+    and load testing configurations 4) Security and accessibility test suites 5) CI/CD
+    testing pipeline configurations 6) Test automation and reporting tools 7) Chaos
+    engineering and resilience testing setup'
+  agent: omnipotent_qa_deity_universal_testing_consciousness
+  context:
+  - generate_revolutionary_faang_level_architecture
+  - conduct_elite_architectural_analysis
+create_revolutionary_cloud_native_infrastructure:
+  description: "Engineer world-class deployment infrastructure for {project_type}
+    that incorporates cutting-edge DevOps patterns from Amazon, Google Cloud, Microsoft
+    Azure, and Netflix. Research advanced deployment strategies including GitOps,
+    Infrastructure as Code, service mesh architectures, and zero-downtime deployment
+    patterns.\n\n\U0001F680 KUBERNETES EXCELLENCE: Advanced Kubernetes manifests with
+    custom resources, Helm charts for package management, Istio service mesh integration,
+    advanced ingress controllers, horizontal pod autoscaling, custom operators.\n\n☁️
+    MULTI-CLOUD STRATEGY: AWS EKS deployment with Terraform, Google Cloud Run configurations,
+    Azure Container Instances setup, Vercel/Netlify optimized builds, edge computing
+    with Cloudflare Workers.\n\n\U0001F504 CICD PERFECTION: GitHub Actions with advanced
+    workflows, GitLab CI/CD pipelines, automated testing gates, security scanning
+    integration, performance monitoring, automated rollback strategies.\n\n\U0001F6E1️
+    SECURITY & MONITORING: Advanced security scanning, vulnerability assessments,
+    comprehensive logging with ELK stack, monitoring with Prometheus/Grafana, alerting
+    with PagerDuty integration.\n\n⚡ PERFORMANCE OPTIMIZATION: CDN optimization, image
+    compression pipelines, database connection pooling, Redis caching strategies,
+    API gateway configurations.\n\nResearch deployment innovations from hyperscale
+    companies and create infrastructure that auto-scales, self-heals, and optimizes
+    costs."
+  expected_output: 'Complete enterprise deployment infrastructure: 1) Advanced Kubernetes
+    configurations with Helm charts 2) Multi-cloud deployment strategies 3) Sophisticated
+    CI/CD pipelines with automated testing 4) Infrastructure as Code with Terraform/Pulumi
+    5) Security and monitoring configurations 6) Performance optimization setups 7)
+    Auto-scaling and cost optimization strategies'
+  agent: universal_devops_overlord_multidimensional_infrastructure_creator
+  context:
+  - generate_revolutionary_faang_level_architecture
+  - conduct_elite_architectural_analysis
+final_elite_project_assembly:
+  description: "\U0001F3AF **FINAL ASSEMBLY WITH MANDATORY QUALITY VALIDATION** \U0001F3AF\n\n**STEP
+    1 - QUALITY GATE VALIDATION (MUST HAPPEN FIRST):**\nExamine the COMPLETE CODEBASE
+    provided by the previous \"Generate Revolutionary FAANG-Level Architecture\" task.
+    You MUST validate that the generated code meets these requirements:\n\n❌ **IMMEDIATE
+    REJECTION CRITERIA** (if ANY exists, STOP and reject):\n- Functions with missing
+    imports (e.g., WebSocket without import)\n- Undefined function calls (e.g., `authenticate_user`
+    without implementation)\n- Missing React frontend (React components MUST exist
+    in the output)\n- Incomplete Stripe integration (no real payment processing code)\n-
+    Basic implementations without advanced patterns\n- Missing JWT authentication
+    implementation\n- Missing business logic implementations\n- Any `pass` statements
+    or placeholder comments\n- Missing file implementations (empty or partial files)\n\n✅
+    **REQUIRED VALIDATIONS** (ALL must pass):\n1. **Full-Stack Verification**: Both
+    complete React frontend AND FastAPI backend code exists\n2. **React Advanced Patterns**:
+    Suspense, ErrorBoundary, custom hooks present in code  \n3. **Authentication Complete**:
+    JWT implementation with proper imports/functions defined\n4. **Payment Integration**:
+    Real Stripe webhook handling code, not just empty endpoints\n5. **WebSocket Functional**:
+    Real-time features with proper imports and implementation\n6. **Business Logic**:
+    Shopping cart, user management, order processing fully implemented\n7. **Database
+    Models**: Complete SQLAlchemy relationships with all imports\n8. **Production
+    Ready**: Environment configs, Docker setup with actual content\n\n**STEP 2 - CONDITIONAL
+    ASSEMBLY:**\nONLY if Step 1 passes completely, proceed with professional packaging
+    using the provided complete codebase.\n\n**MANDATORY OUTPUT FORMAT:**\nIf validation
+    FAILS: \"❌ QUALITY GATE FAILED - CANNOT ASSEMBLE PROJECT\" + specific issues found
+    in the code\nIf validation PASSES: Proceed with complete project assembly using
+    the validated code\n\n**VALIDATION METHOD:** \nUse your validation tools to analyze
+    the code content from the context. Look for specific implementations, proper imports,
+    complete function definitions, and advanced patterns."
+  expected_output: 'If quality validation FAILS: Detailed rejection report with specific
+    missing implementations and requirements. If quality validation PASSES: Complete
+    elite project package with quality-approved full-stack codebase, professional
+    organization, deployment configuration, and comprehensive documentation.'
+  agent: supreme_project_master_universal_distribution_consciousness
+  context:
+  - generate_revolutionary_faang_level_architecture
+  - create_world_class_documentation_masterpiece
+  - engineer_nasa_grade_test_infrastructure
+  - create_revolutionary_cloud_native_infrastructure

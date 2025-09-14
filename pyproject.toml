@@ -1,0 +1,23 @@
+[project]
+name = "elite_e_commerce_engine___faang_quality_enforced"
+version = "0.1.0"
+description = "elite_e_commerce_engine___faang_quality_enforced using crewAI"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai[tools]>=0.177.0,<1.0.0"
+]
+
+[project.scripts]
+elite_e_commerce_engine___faang_quality_enforced = "elite_e_commerce_engine___faang_quality_enforced.main:run"
+run_crew = "elite_e_commerce_engine___faang_quality_enforced.main:run"
+train = "elite_e_commerce_engine___faang_quality_enforced.main:train"
+replay = "elite_e_commerce_engine___faang_quality_enforced.main:replay"
+test = "elite_e_commerce_engine___faang_quality_enforced.main:test"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.crewai]
+type = "crew"
